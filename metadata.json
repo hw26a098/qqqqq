@@ -1,0 +1,6 @@
+{
+  "name": "数字順タップゲーム",
+  "description": "ランダムに出現する数字を1から順番にタップして、脳の判断力と瞬発力を測定するゲームです。2つのゲームモード、詳細なスピード分析グラフ、脳年齢診断、Web Audioによる効果音などを備えています。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
